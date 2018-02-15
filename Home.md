@@ -1,1 +1,1 @@
-Welcome to the Twitch wiki!
+Welcome to the FlagBot wiki
